@@ -1,0 +1,12 @@
+[package]
+name = "nonprofit-rate-limited-worker"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "nonprofit_worker"
+path = "src/queue_worker.rs"
+
+[[bin]]
+name = "queue-worker"
+path = "src/main.rs"
